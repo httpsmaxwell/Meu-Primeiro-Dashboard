@@ -1,0 +1,4 @@
+# Arquivos temporários do Office e do Power BI
+~$*
+*.tmp
+.pbi/
